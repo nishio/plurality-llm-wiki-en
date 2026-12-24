@@ -31,7 +31,7 @@ The chapter explicitly sets up [[Property-and-Contract]] (chapter 4-4) and [[Soc
 
 ## Africa as a leading case
 
-The book singles out African communities — which "indigenously invented mobile money" — as natural early adopters, given existing trust-based, open-source social systems and rapid mobile-fintech adoption.
+The book singles out African communities — which "indigenously invented the concept of mobile money" — as natural early adopters, given existing trust-based, open-source social systems and rapid mobile-fintech adoption.
 
 ## Related concepts
 

@@ -8,7 +8,7 @@ sources:
 
 ## Origin in the manuscript
 
-Nameraka Society (なめらかな社会, *Nameraka-na Shakai*, "smooth society") was added to the English manuscript of [[plurality-book]] by [[pluralitybook-upstream-2024-2026]] **PR #1055** (Taiyou, merged 2025-01-23) as a ~37-line new sub-section of chapter 3-3 [[The-Lost-Dao]] titled **"Quality Control and Nameraka Society"**.
+Nameraka Society (なめらかな社会, *Nameraka-na Shakai*, "smooth society") was added to the English manuscript of [[plurality-book]] by [[pluralitybook-upstream-2024-2026]] **PR #1055** (Taiyou, merged 2025-01-23) as a 31-line new sub-section of chapter 3-3 [[The-Lost-Dao]] titled **"Quality Control and Nameraka Society"**.
 
 Before PR #1055 the concept was absent from the English manuscript. It is canonically a *Japanese* concept articulated by [[Ken-Suzuki]] in the 2000s and consolidated in his 2013 book *The Nameraka Society and its Enemies* (なめらかな社会とその敵, Keiso Shobo).
 
@@ -69,3 +69,7 @@ This is the manuscript's explicit naming of Nameraka as **a second [[The-Lost-Da
 - The book footnotes a **Simmel ↔ Deleuze bridging note** (PR #1059): "ジンメルの交差的(非)個人との共通性もみられる。ジンメルが社会的関係性からdividualを見たのに加えたが、鈴木はより生物学的視点から考察を試みたドゥルーズの"dividual"から着想している。" This is rendered in Japanese inside an English-language manuscript — a notable wiki森 observation. The intent is that Simmel approached dividual *from social relationships*, whereas Suzuki took inspiration from Deleuze's *more biological viewpoint*. The EN manuscript thus contains a Japanese-language footnote about a Japan-side reading of the German tradition.
 - The "another lost Dao" framing is rhetorically strong but theoretically informal: in what concrete sense does Japanese PDCA / Kaizen / Nameraka constitute a "loss"? PDCA and Kaizen were industrially **adopted, not lost**, in Japan and Toyota. The "loss" appears to be a *missed social-theoretical extension* — Suzuki's Nameraka — rather than a literal loss like ARPA-era networking. The book leaves this asymmetry unaddressed.
 - Whether the Nameraka vision is more naturally a precursor to [[Plurality]], an alternative to it, or a complement: the book's choice to file it under [[The-Lost-Dao]] suggests *precursor*, but the [[Liquid-Democracy]] and [[Social-Markets]] footnotes treat divicracy and PICSY as *technical mechanisms* available to Plurality. Both readings coexist in the manuscript.
+
+## Updates
+
+- 2026-12-25: PR #1055 added 31 lines, not ~37. Note also that the manuscript's own footnote hedges the first link of the lineage above: "It is uncertain that Deming had direct influence from Wiener's cybernetics" (from [[pluralitybook-upstream-2024-2026]], `3-3-the-lost-dao.md`).

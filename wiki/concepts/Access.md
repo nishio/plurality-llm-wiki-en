@@ -19,7 +19,7 @@ From [[plurality-book]] chapter **4-5 Access**, [[Plurality]] cannot be realized
 The chapter develops the access story through Taiwan, Estonia and Ukraine:
 
 - **Taiwan** — Plural Innovation strategy, civil-society-driven digital services.
-- **Estonia** — e-Estonia, the e-residency program, and the mRiik state app launched as a successor to Diia.
+- **Estonia** — digital public services and the mRiik state app, which the book calls "largely inspired by the Ukrainian app Diia".
 - **Ukraine** — the Diia app, developed under Mykhailo Fedorov (the book also flags Ukraine's wartime willingness to share code and UX with Estonia).
 
 The book treats these as proofs of concept that "fundamental functions and democratic essence" of Digital Public Infrastructure can be similar across jurisdictions even as each adapts.
@@ -39,3 +39,7 @@ The chapter argues access is a **right**, not a market amenity — alongside but
 
 - Where does Access sit when state-issued ID is a precondition for using public services, and the same state has authoritarian tendencies?
 - The book treats Estonia, Taiwan and Ukraine as success cases; how transferable are they to states with weaker civil society or less digital literacy?
+
+## Updates
+
+- 2026-12-25: mRiik is Estonia's app inspired by Ukraine's Diia, not a successor to it. Also removed e-residency from this list: chapter 4-5 does not mention it; the book links to it only in 6-1, as "e-citizenship" (from [[plurality-book]], `4-5-access.md`, `6-1-workplace.md`).

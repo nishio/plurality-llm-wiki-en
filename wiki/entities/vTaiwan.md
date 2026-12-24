@@ -18,7 +18,7 @@ From [[plurality-book]] chapter **2-2 The Life of a Digital Democracy**, vTaiwan
 
 ## Notable cases
 
-The book recounts vTaiwan's role in surfacing consensus on contested issues including the regulation of Uber and on policy around online sales of alcohol.
+The book says vTaiwan held detailed deliberations on 28 issues, 80% of which led to legislative action, mostly on technology regulation: "the regulation of ride sharing, responses to non-consensual intimate images, regulatory experimentation with financial technology and regulation of AI."
 
 ## Genealogy
 
@@ -51,4 +51,6 @@ These are presented as proofs that "many conflicts have common knowledge problem
 
 ### 2026-05-27: 2015 Uber case as the first Alignment Assembly template
 
-The book describes vTaiwan as the platform that "surfaced consensus on contested issues including the regulation of Uber and on policy around online sales of alcohol." With the 2024 fraud-act Alignment Assembly in view ([[collaborative-immune-system]], [[ai-alignment-cannot-be-top-down]]), the 2015 Uber case becomes legible as the **template** Taiwan refined for nearly a decade before applying it at scale to AI-generated scam ads. The shared diamond shape: open discovery (Polis statements / SMS broadcast) → protected definition (structured deliberation) → cross-cluster bridging statements → legislative implementation. The 2024 Alignment Assembly is "vTaiwan + AI assistants (sensemaker, transcripts, synthesis) + nationally-stratified sortition." The book treated the Uber case as a Plural-deliberation success; the post-book material treats it as the prototype of an institutional pattern.
+The book lists "the regulation of ride sharing" first among the technology-regulation questions vTaiwan took up. With the 2024 fraud-act Alignment Assembly in view ([[collaborative-immune-system]], [[ai-alignment-cannot-be-top-down]]), the 2015 Uber case becomes legible as the **template** Taiwan refined for nearly a decade before applying it at scale to AI-generated scam ads. The shared diamond shape: open discovery (Polis statements / SMS broadcast) → protected definition (structured deliberation) → cross-cluster bridging statements → legislative implementation. The 2024 Alignment Assembly is "vTaiwan + AI assistants (sensemaker, transcripts, synthesis) + nationally-stratified sortition." The book treated the Uber case as a Plural-deliberation success; the post-book material treats it as the prototype of an institutional pattern.
+
+- 2026-12-25: Replaced the description of vTaiwan's cases. The earlier text named online alcohol sales and was partly shown as a quotation, but neither the PDF-time nor the current manuscript of chapter 2-2 says this (from [[plurality-book]], `2-2-the-life-of-a-digital-democracy.md`).

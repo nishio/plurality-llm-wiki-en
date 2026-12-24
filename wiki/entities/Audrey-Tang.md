@@ -16,7 +16,7 @@ She is identified in the book's three-part definition of [[Plurality]] with the 
 
 ## Biographical arc in the book
 
-The book recounts her arrival in public service via [[Sunflower-Movement]]-era "reverse mentor" recruitment by Jaclyn Tsai. She was one of the world's first ministers in charge of digital participation. Her role expanded as the Ministry of Digital Affairs (數位部) was established in 2022.
+The book recounts her arrival in public service via [[Sunflower-Movement]]-era "reverse mentor" recruitment by Jaclyn Tsai. Tsai was one of the world's first ministers in charge of digital participation; Tang took over that role in 2016. Tang's role expanded as the Ministry of Digital Affairs (數位部) was established in 2022.
 
 ## Why 數位
 
@@ -86,4 +86,6 @@ From [[collaborative-immune-system]]: board member of **ROOST** (Robust Open Onl
 - "I insist on relinquishing copyright because if I disappear tomorrow, future generations can make use of the materials that I have." (from the *Good Enough Ancestor* documentary)
 - "When we hear 'the singularity is near' — let us remember: The **Plurality** is here." (closing of the [[civic-ai-manifesto]])
 - "We, the people, are the alignment system we have been waiting for." ([[ai-alignment-cannot-be-top-down]])
-- "Give no trust to get no trust." (from the Firing Line PBS appearance, October 2025)
+- "To give no trust is to get no trust." (from the Firing Line PBS appearance, October 2025)
+
+- 2026-12-25: Two corrections. (1) "One of the world's first ministers in charge of digital participation" describes [[Jaclyn-Tsai]] in the manuscript; Tang took that role in 2016 (from [[plurality-book]], `2-1-a-view-from-yushan.md`). (2) The trust aphorism now follows the wording in [[audreyt-org-profile]].

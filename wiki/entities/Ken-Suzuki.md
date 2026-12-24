@@ -60,7 +60,7 @@ Ken Suzuki is a clear case of **JA → EN reverse integration**: a concept linea
 - [[The-Lost-Dao]] — where the "second cybernetics lineage" sub-section was added
 - [[Liquid-Democracy]] — divicracy footnote
 - [[Social-Markets]] — PICSY footnote
-- [[Takahiro-Anno]] — explicitly cited by PR #1055 as a contemporary inheritor of the Nameraka vision
+- [[Takahiro-Anno]] — named by PR #1055 among those the Nameraka vision continues to influence
 
 ## Open Questions
 

@@ -14,7 +14,7 @@ From [[plurality-book]] chapter **2-1 A View From Yushan**, the Sunflower Moveme
 The book treats the movement as a pivot point:
 
 - it led to a change of government and the rise of new political parties;
-- the government invited younger "reverse mentors" from civil society to help officials learn from youth — including [[Jaclyn-Tsai]], one of the world's first ministers in charge of digital participation;
+- ministers invited younger "reverse mentors" to help them learn from youth and civil society — [[Jaclyn-Tsai]], one of the world's first ministers in charge of digital participation, recruited [[Audrey-Tang]] this way;
 - [[Jaclyn-Tsai|Tsai]] recruited [[Audrey-Tang]], who ultimately took the role in 2016 and in 2022 became Taiwan's first Minister of Digital Affairs;
 - the technologies developed in and after the movement — including civic-tech tools like [[vTaiwan]] — became part of Taiwan's distinctive [[Digital-Democracy]].
 
@@ -47,3 +47,5 @@ From [[civic-ai-manifesto]]: the 2014 collapse of trust was "largely due to 'eng
 From [[audreyt-org-profile]] (citing Tang's October 2025 *Firing Line* / PBS appearance): the Polis-style consensus-finding tooling **built inside the occupied parliament during the 24 days of the Sunflower Movement** is now visible as the direct lineal ancestor of what X.com adopted as **Community Notes** (formerly Birdwatch). The book ([[plurality-book]] chapter 5-4) had already cited Community Notes as the largest-scale concrete instance of Plurality on the contemporary internet; the post-book material closes the loop by making the genealogical line — Sunflower 2014 → Polis (Occupy Seattle origin) → vTaiwan → Birdwatch → Community Notes → X.com **Collaborative Notes** (AI-drafted, human-corrected) — fully explicit. The pattern: occupy → demo a better system → the demo becomes infrastructure.
 
 - 2026-11-07: The reverse mentor in the earlier list should be Audrey Tang. The manuscript describes Jaclyn Tsai as one of the world's first ministers in charge of digital participation and as the minister who recruited Tang, not as one of the younger civil-society mentors (from [[plurality-book]]; evidence: local manuscript `contents/english/2-1-a-view-from-yushan.md:29`, also quoted in [[Jaclyn-Tsai]]:12; the mistaken attribution was already present in wiki commit `feeacb6`; `97d9d64` only linked the name).
+
+- 2026-12-25: Applied the 2026-11-07 correction to the list itself: Tsai is the minister who recruited, Tang the one recruited.

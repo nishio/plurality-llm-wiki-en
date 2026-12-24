@@ -9,7 +9,7 @@ sources:
 
 ## Role in the manuscript
 
-Takahiro Anno is the lead worked example added to the **"Frontiers of augmented deliberation"** section of chapter 5-4 [[Augmented-Deliberation]] in the post-PDF upstream ([[pluralitybook-upstream-2024-2026]] PR #1043, merged 2024-12-21). He is also named, by reference, in the PR #1055 sub-section of [[The-Lost-Dao|3-3]] as a "contemporary inheritor" of the [[Nameraka-Society|Nameraka]] / [[Ken-Suzuki|Suzuki]] vision.
+Takahiro Anno is the lead worked example added to the **"Frontiers of augmented deliberation"** section of chapter 5-4 [[Augmented-Deliberation]] in the post-PDF upstream ([[pluralitybook-upstream-2024-2026]] PR #1043, merged 2024-12-21). He is also named, by reference, in the PR #1055 sub-section of [[The-Lost-Dao|3-3]] among the "Japanese social scientists and engineers" whom the [[Nameraka-Society|Nameraka]] / [[Ken-Suzuki|Suzuki]] vision continues to influence.
 
 ## The 2024 Tokyo gubernatorial campaign
 
@@ -53,3 +53,5 @@ Note: the existing `concepts/Augmented-Deliberation.md` `## Updates` section had
 - 2026-11-07: Original Open Questions item: The manuscript footnote is silent on whether AI-Anno's voice was a **clone of Anno's own voice** or a generic TTS voice. [[civic-ai-manifesto]] describes it as a "phone-callable AI voice clone" — the more specific framing. Updated the voice question to keep the YouTube and phone systems distinct after the count correction. The correction establishes the counting scope, with the YouTube voice mechanism still unverified (from [[civic-ai-manifesto]], locally saved text, line 96; `becbda4d7c77f79ac05594f7cb5e868776f30424`, 2026-10-01; cross-wiki audit recorded in `/Users/nishio/grasp-nishio/LOG.md:760`, entry dated 2026-10-06).
 
 - 2026-11-07: Corrected the year of the manifesto citation from 2026 to 2025. Its account of Team Mirai is in the 2025-09-01 speech (from [[civic-ai-manifesto]]:13; evidence: saved original `raw/audrey-tang-civic-ai-manifesto.md:5,98`; incorrect year introduced in wiki commit `4470272`).
+
+- 2026-12-25: Removed "contemporary inheritor" from quotation marks; the phrase is not in the manuscript, which says the vision "continue[s] to influence many Japanese social scientists and engineers including Takahiro Anno" (from [[pluralitybook-upstream-2024-2026]], `3-3-the-lost-dao.md`).

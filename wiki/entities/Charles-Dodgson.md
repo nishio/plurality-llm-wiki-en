@@ -7,7 +7,7 @@ sources:
 
 ## In the book
 
-[[plurality-book]] mentions Charles Dodgson briefly in chapter **5-6 Plural Voting**, as the figure who in *The Principles of Parliamentary Representation* (1884) first studied the question of weighting votes for people holding multiple votes — "the same line of thinking that later led to [[Quadratic-Voting]]" and to [[Liquid-Democracy]]. The book notes parenthetically that he is "the mathematician better known as Lewis Carroll".
+[[plurality-book]] mentions Charles Dodgson briefly in chapter **5-6 Plural Voting**, tracing [[Liquid-Democracy]] back to his "path-breaking work" and saying that he "also first posed the question of weighting of votes for people holding multiple votes that helped inspire QV" ([[Quadratic-Voting]]). It cites *The Principles of Parliamentary Representation* (1884) and notes parenthetically that he is "a.k.a. Lewis Carroll, author of the children's classic *Alice in Wonderland*".
 
 ## Background
 
@@ -19,3 +19,7 @@ Charles Lutwidge Dodgson (1832–1898) — best known by his pen name **Lewis Ca
 - [[Quadratic-Voting]]
 - [[Plural-Voting]]
 - [[Lionel-Penrose]]
+
+## Updates
+
+- 2026-12-25: Two phrases shown as quotations were this wiki's own paraphrases; replaced with the manuscript's wording (from [[plurality-book]], `5-6-⿻-voting.md`).
