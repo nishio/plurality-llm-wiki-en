@@ -27,7 +27,7 @@ The book offers a Plural fix: **Quadratic Liquid Democracy** (implemented by [[R
 
 ## Related concept: divicracy
 
-A footnote in [[plurality-book]] flags a related concept — **dividual democracy ("divicracy")** — originated by Ken Suzuki. Unlike standard LD, divicracy allows splitting one's vote across multiple positions on a single issue (drawing on Gilles Deleuze's notion of the "dividual" against the indivisible "individual"). The book treats this as a political extension of LD into a richer identity model.
+A footnote in [[plurality-book]] flags a related concept — **dividual democracy ("divicracy")** — originated by Ken Suzuki. Unlike standard LD, divicracy allows not only delegating one's vote but also splitting it across multiple political issues (drawing on Gilles Deleuze's notion of the "dividual" against the indivisible "individual"). The book treats this as a political extension of LD into a richer identity model.
 
 ## Related concepts
 

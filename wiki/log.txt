@@ -3,6 +3,7 @@
 # Format: <YYYY-MM-DD HH:MM>\t<type>\t<title>
 # Regenerate: python3 scripts/refresh_logs.py
 
+2026-12-25 00:06	filing-back	Liquid-Democracy の divicracy の説明を、同じ頁の脚注の引用に合わせた
 2026-11-07 20:30	filing-back	Open Questions の現状突合（Codex gpt-6.1-sol、閉じる 1・現状更新 7・継続 44・人の判断待ち 1）
 2026-11-07 20:30	filing-back	ページをまたいだ食い違いの監査（Codex gpt-6.1-sol、閉じる 1・現状更新 7・継続 44・人の判断待ち 1、本物 9・古い方が残っている 5・判定できない 3）
 2026-10-08 12:20	filing-back	Audrey-Tang role titles corrected
