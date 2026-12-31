@@ -17,7 +17,7 @@ ISR can support:
 - non-verbal cues (gesture, gaze, body language) that are lost in text,
 - the building of trust and intimacy needed to make richer collaboration possible (see [[Augmented-Deliberation]] for what conversation alone cannot deliver).
 
-The Park of Aging at the National Museum of Emerging Science and Innovation (Miraikan) in Tokyo opens the chapter as an illustration: visitors don sensory dampers and body weights to inhabit an older person's perceptual world — an empathy-building immersive experience.
+The Park of Aging at the National Museum of Emerging Science and Innovation (Miraikan) in Tokyo, which opens the previous chapter, 5-1 [[Post-Symbolic-Communication]], is a related illustration: visitors don sensory dampers and body weights to inhabit an older person's perceptual world — an empathy-building immersive experience.
 
 ## Risks the book flags
 

@@ -11,7 +11,7 @@ sources:
 
 > "Norbert Wiener coined the term 'cybernetics' for a field studying such rich interactive systems. By perceiving the limits of the box of modernity they highlighted even as they helped construct it, these pioneers helped us imagine a social world outside it, pointing the way towards a vision of a Connected Society that harnesses the potential of collaboration across diversity."
 
-He appears in a list alongside [[Georg-Simmel]] (the "web" critique of individualist identity) and [[John-Dewey]] (American democracy's limits) as a pre-history of the Plural / [[Connected-Society]] vision. The mention is one sentence.
+He appears in a list alongside [[Georg-Simmel]] (the "web" critique of individualist identity) and [[John-Dewey]] (American democracy's limits) as a pre-history of the Plural / [[Connected-Society]] vision. The same chapter also has a dedicated subsection, "Norbert Wiener's cybernetic society."
 
 ## Background
 

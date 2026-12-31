@@ -18,7 +18,7 @@ raw_sources:
 ## Authors
 
 - [[Glen-Weyl]] — founder of RadicalxChange, of Microsoft Research's Plural Technology Collaboratory and the Plurality Institute, and co-author of *Radical Markets*.
-- [[Audrey-Tang]] — inaugural Minister of Digital Affairs of Taiwan and inaugural "digital" minister of the Plurality Institute community.
+- [[Audrey-Tang]] — Taiwan's digital minister from 2016 and its first Minister of Digital Affairs (2022–2024).
 - The book is explicitly community-authored under a CC0 community-governance protocol the authors call ⿻ Management Protocol, with dozens of named contributors tracked via community credit tokens.
 
 ## Structural Overview

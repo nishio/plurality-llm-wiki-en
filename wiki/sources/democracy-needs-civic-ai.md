@@ -22,7 +22,7 @@ Tang frames the Civic AI argument as a personal scene: aboard a flight in airpla
 - A Kami "cultivated by how we care about each other and the world" returns to "the thing care always centres on: attention to a relationship."
 - The default trajectory: "One powerful system. One general intelligence. Trained on everything, governing everything, optimising everything — from above. A singleton so capable it renders politics unnecessary. In this story, democracy is not destroyed. It is simply … outgrown."
 - A bounded local Kami runs on hardware "we hold, inspect and can shut down" — pi.audreyt.org references a guide for running a frontier model with stable, contestable decision traces.
-- Connects to the Civic AI Conference 2026 at Rhodes House, Oxford (25 March 2026), where Glen Weyl was among the keynote speakers.
+- Connects to the Civic AI Conference 2026 at Rhodes House, Oxford (25 March 2026). The saved agenda lists Joan Tronto, Audrey Tang, and Rosalind Picard as keynote speakers (see [[civic-ai-conference-2026]]).
 
 ## Concepts touched
 - [[Plurality]], [[Augmented-Deliberation]], [[Adaptive-Administration]], [[Generative-Foundation-Models]]

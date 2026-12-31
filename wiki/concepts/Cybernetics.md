@@ -13,7 +13,7 @@ sources:
 
 Wiener and cybernetics are placed alongside [[Georg-Simmel]]'s "web" and [[John-Dewey]]'s pragmatist critique of state institutions as part of the **20th-century pre-history of Plurality** — earlier attempts to articulate a non-monist, network-aware vision of social and technical systems.
 
-The book does not develop cybernetics in detail; it appears only as a thread in the genealogy chapter.
+The book treats cybernetics in the genealogy chapter, which has a dedicated subsection, "Norbert Wiener's cybernetic society."
 
 ## Background
 
@@ -28,4 +28,4 @@ Cybernetics is the trans-disciplinary study of regulatory and feedback systems, 
 
 ## Updates
 
-- 2026-11-07: The statement above that the book does not develop cybernetics in detail overlooks its dedicated subsection, "Norbert Wiener's cybernetic society," covering homeostasis, communication, Wiener's politics, and his doubts about social science. This subsection already existed in the recorded baseline; the later Nameraka discussion adds another lineage (from [[plurality-book]] and [[pluralitybook-upstream-2024-2026]]; evidence: upstream commit `a5cb02ea`, `contents/english/03-02-the-lost-dao.md:75–82`; local manuscript `contents/english/3-2-connected-society.md:152–158`; [[Nameraka-Society]]:17–22).
+- 2026-11-07: (Body text corrected 2026-12-31.) The earlier statement that the book does not develop cybernetics in detail overlooks its dedicated subsection, "Norbert Wiener's cybernetic society," covering homeostasis, communication, Wiener's politics, and his doubts about social science. This subsection already existed in the recorded baseline; the later Nameraka discussion adds another lineage (from [[plurality-book]] and [[pluralitybook-upstream-2024-2026]]; evidence: upstream commit `a5cb02ea`, `contents/english/03-02-the-lost-dao.md:75–82`; local manuscript `contents/english/3-2-connected-society.md:152–158`; [[Nameraka-Society]]:17–22).

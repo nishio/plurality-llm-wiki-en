@@ -3,6 +3,11 @@
 > 直近 7 日分のみ。全件 compact 履歴は [log.txt](log.txt)、それより古い entry の詳細は `git log -- wiki/log.md` で参照。
 > 更新は `python3 scripts/refresh_logs.py` で log.txt と log.md を再生成する。
 
+## [2026-12-31 15:03] lint | 頁末の Updates でだけ訂正されていた誤りを、5 ページの本文でも直した
+
+- 2026-11-07 の監査の訂正は頁末に足され、本文は誤ったままだった。経緯は各頁の Updates に残っている
+- 直した所: plurality-book（Tang の肩書き）、democracy-needs-civic-ai（会議の基調講演者に Weyl を挙げていた）、Immersive-Shared-Reality（Park of Aging は 5-1 の冒頭）、Cybernetics・Norbert-Wiener（本書には Wiener の専用の項がある）
+
 ## [2026-12-31 15:02] lint | AI-Anno の「77%」の説明を、11-07 の訂正に合わせて本文でも直した
 
 - `Augmented-Deliberation` の本文に、訂正済みの誤り（人間 1 人の回答速度の 77%）が残っていた。原稿の脚注 AIAnno どおり「寄せられた質問の 77%」にした
