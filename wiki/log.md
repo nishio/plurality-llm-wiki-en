@@ -3,6 +3,11 @@
 > 直近 7 日分のみ。全件 compact 履歴は [log.txt](log.txt)、それより古い entry の詳細は `git log -- wiki/log.md` で参照。
 > 更新は `python3 scripts/refresh_logs.py` で log.txt と log.md を再生成する。
 
+## [2026-12-31 15:02] lint | AI-Anno の「77%」の説明を、11-07 の訂正に合わせて本文でも直した
+
+- `Augmented-Deliberation` の本文に、訂正済みの誤り（人間 1 人の回答速度の 77%）が残っていた。原稿の脚注 AIAnno どおり「寄せられた質問の 77%」にした
+- 本の引用を英語原稿（pluralitybook/plurality 5cca933）と機械で突き合わせた。一致 100、ずれ 31。ずれは、ほとんどが文中の省略・表記・リンクの差だった。本以外の出典の引用は照合していない
+
 ## [2026-12-25 03:10] lint | 本の引用として書かれていたが原稿に無い文と、人物・PR の事実の誤りを直した
 
 - 見た範囲: 全 114 頁の引用文を、本の英語原稿（PDF 時点の tag と 2026-12 時点の HEAD）と機械で照合。本文は投票系・Plurality・Digital-Democracy・Policy などの概念ページの大半と、人物・組織のほぼ全部を読んだ。civic.ai と vitalik 系の出典の引用は、原文と照合していない
